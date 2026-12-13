@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QING Lab — Engineering &amp; Open Source</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --border: #e2e8f0;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    main {
+      max-width: 720px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem;
+    }
+    h1 { font-size: 1.875rem; margin-bottom: 0.75rem; }
+    p.lead { color: var(--muted); margin-bottom: 1.5rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+    .box h2 { font-size: 1rem; margin-bottom: 0.35rem; color: var(--accent); }
+    .box p { font-size: 0.9rem; color: var(--muted); }
+    footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 1rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>QING Lab</h1>
+    <p class="lead">Personal technical experiments, developer utilities, and open-source project portal.</p>
+    <div class="grid">
+      <div class="box">
+        <h2>Developer Tools</h2>
+        <p>Lightweight automation scripts, observability dashboards, and CLI workflows.</p>
+      </div>
+      <div class="box">
+        <h2>Knowledge &amp; Docs</h2>
+        <p>Structured reading notes, technical documentation, and static web prototypes.</p>
+      </div>
+    </div>
+    <footer>
+      Maintained by <a href="https://github.com/Huangqingsen021110">Huangqingsen021110</a> &middot; Static Portal
+    </footer>
+  </main>
+</body>
+</html>
